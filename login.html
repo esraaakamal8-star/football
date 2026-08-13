@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login-style.css">
+        <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+</head>
+<body>
+    <div class="login-container">
+  <div class="login-box">
+    <h2>Welcome Back 👋</h2>
+    <p>Sign in to continue</p>
+
+    <form id="login-form">
+
+      <div class="input-box">
+        <i class="ri-mail-line"></i>
+        <input
+          type="email"
+          placeholder="Email Address"
+          required
+          id="email"
+        >
+      </div>
+
+      <div class="input-box">
+        <i class="ri-lock-line"></i>
+        <input
+          id="password"
+          type="password"
+          placeholder="Password"
+          required
+        >
+
+        <i class="ri-eye-line" id="eye"></i>
+      </div>
+
+      <div class="options">
+        <label class="label-check">
+          <input type="checkbox">
+          Remember Me
+        </label>
+
+        <a href="#">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="login-button" id="login-button">Login</button>
+
+      <div class="line">
+        <hr>
+        <span>or continue with</span>
+        <hr>
+      </div>
+
+      <div class="icons">
+
+        <button type="button" class="icon-button">
+          <img src="g (2).png">
+        </button>
+    
+        <button type="button" class="icon-button">
+            <img src="h.png">
+        </button>
+
+        <button type="button" class="icon-button">
+          <img src="f.png" >
+        </button>
+      </div>
+
+      <div class="signup">
+        <span class="register-text">Don't have an account?</span>
+        <a href="#">Register</a>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<script>
+    const eye =document.getElementById("eye")
+    eye.addEventListener("click",function(){
+    if(password.type === "password"){
+        password.type="text"
+        eye.classList.remove("ri-eye-line")
+        eye.classList.add("ri-eye-off-line")
+    }else{
+        password.type="password"
+        eye.classList.remove("ri-eye-off-line")
+        eye.classList.add("ri-eye-line")
+
+    }
+})
+
+const form = document.getElementById("login-form");
+form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    window.location.href = "index.html";
+});
+</script>
+</body>
+</html>

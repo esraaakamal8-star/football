@@ -1,0 +1,500 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    width:100%;
+    overflow-x:hidden;
+}
+
+.hero-section{
+    color: aliceblue;
+    background: #093024;
+    background-image:
+      linear-gradient(90deg, #103C31 2px, transparent 2px);
+    background-size: 112px 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    padding: 100px;
+    width: 100%;
+
+}
+
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+    background:#09563f;
+}
+
+.navbar-brand{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.navbar-brand span{
+    display: inline-block;
+    animation: moveup 0.6s infinite;
+}
+
+@keyframes moveup{
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+.nav-link{
+    font-size: 18px;
+}
+
+.sign{
+    display: inline-block;
+    color: #C4FB5E;
+    border: 1px solid #1E5A47;
+    border-radius: 30px;
+    padding: 8px 20px;
+}
+
+.sign p{
+    margin: 0;
+    font-size: 15px;
+}
+
+.head{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.head h1{
+    font-size: 80px;
+}
+
+.text p{
+    font-size: 20px;
+    width: 100%;
+    text-align: center;
+    color: #DDE7E2;
+}
+
+.button-section{
+    margin-top: 20px;
+    
+}
+
+.learning{
+    background-color: #BEF264;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px;
+    margin-right: 20px;
+}
+
+.open{
+    border: 1px solid #dfede9;
+    padding: 12px;
+    color: whitesmoke;
+    font-weight: bold;
+}
+
+.open:hover{
+    border:1px solid #dfede9 ;
+}
+
+.learning:hover{
+    background-color: #BEF264;
+    color: #093024;
+}
+
+.h-section,.title{
+    color: #093024;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+}
+
+.h-section h2,.title{
+  padding-top: 200px;
+}
+
+#h-section{
+    scroll-margin-top: 80px;
+}
+
+#videos-section{
+    scroll-margin-top: 80px;
+}
+
+section{
+    background-color: #E9F5EB;
+}
+
+hr{
+    width: 90px;
+    height: 6px;
+    background-color: #a3f107;
+    border: none;
+    border-radius: 10px;
+    margin: 15px auto 40px;
+}
+
+.ball-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.ball-section p{
+    background-color:whitesmoke;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    transition: transform 0.3 ease-in-out;
+    cursor: grab;
+    border: 1px solid #1E5A47;
+    
+}
+.active{
+    background-color: #1E5A47 !important;
+    color: whitesmoke;
+}
+.ball-section p:hover{
+    transform: translateY(-5px);
+}
+
+.card {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    grid-template-areas:
+        "img h5"
+        "img describe"
+        "img footbal-sign";
+    gap: 10px 20px;
+    align-items: center;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+}
+
+.card img {
+    grid-area: img;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    justify-self: center;
+    align-self: center; 
+}
+
+.card h5 {
+    grid-area: h5;
+    margin: 0;
+    font-size: 32px;
+    color: #0C3D2E;
+}
+
+.describe {
+    grid-area: describe;
+    margin: 0;
+    color: #4F6E5D;
+    line-height: 1.6;
+}
+
+.footbal-sign {
+    grid-area: footbal-sign;
+    display: inline-block;
+    width: fit-content;
+    padding: 8px 16px;
+    background: #E7F3E5;
+    border-radius: 8px;
+    color: #0C3D2E;
+    font-weight: 600;
+}
+
+.videos{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.video-card{
+    width:350px;
+    height:220px;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+    cursor:pointer;
+    background:#083b33;
+}
+
+.video-card video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.play-btn{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#C7FF3D;
+    color:#083b33;
+    font-size:30px;
+    transition:.3s;
+}
+
+.play-btn p{
+    margin-left: 38%;
+    margin-top: 10px;
+
+}
+.video-card h3{
+    position:absolute;
+    left:20px;
+    bottom:15px;
+    color:#fff;
+    font-size:22px;
+}
+
+.video-card:hover .play-btn{
+    transform:scale(1.15);
+}
+
+.video-card:hover video{
+    transform:scale(1.08);
+    transition:.5s;
+}
+
+footer{
+    background-color: #083b33;
+    text-align: center;
+    padding: 50px;
+    color: whitesmoke;
+    margin-top: 100px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.handball-image {
+    width: 550px;
+    height: 500px;
+}
+
+/* ==========================
+   TABLETS (992px وأقل)
+========================== */
+
+@media (max-width: 992px) {
+
+    .hero-section{
+        padding: 120px 40px 80px;
+        text-align: center;
+    }
+
+    .head h1{
+        font-size: 60px;
+    }
+
+    .text p{
+        font-size:18px;
+    }
+
+    .card{
+        width:85%;
+        grid-template-columns:150px 1fr;
+    }
+
+    .video-card{
+        width:300px;
+    }
+
+}
+
+
+/* ==========================
+   MOBILE (768px وأقل)
+========================== */
+
+@media (max-width:768px){
+
+    .navbar-brand{
+        margin-top:0;
+        font-size:28px !important;
+    }
+
+    .nav-link{
+        margin-top:10px;
+        text-align:center;
+    }
+
+    .container-fluid{
+        padding:10px 15px;
+    }
+
+    .hero-section{
+        padding:120px 20px 70px;
+    }
+
+    .head h1{
+        font-size:50px;
+    }
+
+    .text p{
+        font-size:16px;
+    }
+
+    .button-section{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+        width:100%;
+        align-items:center;
+    }
+
+    .learning,
+    .open{
+        width:220px;
+        margin-right:0;
+    }
+
+    .ball-section{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .card{
+        width:92%;
+        grid-template-columns:1fr;
+        grid-template-areas:
+        "img"
+        "h5"
+        "describe"
+        "footbal-sign";
+        text-align:center;
+    }
+
+    .card img{
+        width:120px;
+        height:120px;
+    }
+
+    .card h5{
+        font-size:28px;
+    }
+
+    .footbal-sign{
+        justify-self:center;
+    }
+
+    .video-card{
+        width:92%;
+        height:220px;
+    }
+
+    footer{
+        padding:30px 15px;
+        font-size:14px;
+    }
+
+}
+
+
+/* ==========================
+   SMALL PHONES (480px وأقل)
+========================== */
+
+@media (max-width:480px){
+
+    .hero-section{
+        padding:110px 15px 60px;
+    }
+
+    .head h1{
+        font-size:38px;
+    }
+
+    .sign{
+        padding:6px 14px;
+    }
+
+    .sign p{
+        font-size:13px;
+    }
+
+    .text p{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+    .learning,
+    .open{
+        width:100%;
+        max-width:250px;
+    }
+
+    .ball-section p{
+        width:90%;
+        text-align:center;
+    }
+
+    .card{
+        padding:20px 15px;
+    }
+
+    .card h5{
+        font-size:24px;
+    }
+
+    .describe{
+        font-size:15px;
+    }
+
+    .video-card{
+        height:190px;
+    }
+
+    .video-card h3{
+        font-size:18px;
+    }
+
+    .play-btn{
+        width:60px;
+        height:60px;
+    }
+
+    .play-btn p{
+        margin-top:7px;
+        margin-left:35%;
+        font-size:28px;
+    }
+
+}

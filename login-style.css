@@ -1,0 +1,186 @@
+
+*{
+    box-sizing: border-box;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+body{
+    min-height: 100vh;
+    background-image: url("ChatGPT\ Image\ Jul\ 5\,\ 2026\,\ 01_42_46\ AM.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.login-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.login-box {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.1);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  width: 500px;
+}
+
+.input-box{
+    display: flex;
+    align-items: center;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 0 15px;
+    margin-bottom: 20px;
+}
+
+.input-box input{
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 16px 12px;
+    margin: 0;
+}
+
+.input-box:focus-within{
+    box-shadow: 0 0 0 3px rgba(7, 109, 28, 0.2);
+}
+
+.ri-lock-line,
+.ri-mail-line{
+    font-size: 20px;
+    color: #103C31;
+    background: #E9F5EB;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.login-button {
+  background: linear-gradient(
+    135deg,
+    #103C31,
+    #388846
+  );
+
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 20px;
+  transition: .3s;
+  width: 100%;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(99,102,241,.25);
+}
+
+h2,p{
+  text-align: center;
+}
+
+.options{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.signup{
+  text-align: center;
+}
+
+.line{
+  display: flex;
+  text-align: center;
+  margin: 15px 0;
+  gap: 10px;
+}
+
+hr{
+  flex: 1;
+  border: none;
+  height: 2px;
+  background-color: #ddd;
+
+}
+
+.icons{
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  border-radius: 10px;
+}
+
+img{
+  width: 100%;
+  height: 35px;
+ object-fit: cover;
+}
+
+.icon-button{
+  background-color: #ffffff;
+  border: 0;
+  border-radius:10px ;
+  box-shadow: 0 20px 40px rgba(0,0,0,.15);
+  margin-bottom: 10px;
+}
+
+a{
+  text-decoration: none;
+  transition: color 0.3s;
+  color: #103C31;
+}
+
+a:hover{
+  color: #388846;
+}
+
+input[type="checkbox"] {
+  accent-color:#388846;
+  transform: scale(1.3);
+}
+
+
+.register-text{
+  color: #5f666b;
+}
+
+@media(max-width :768px){
+  .login-box{
+    width: 300px;
+  }
+
+
+  .label-check{
+    font-size: 12px;
+
+  }
+
+  .options a{
+    font-size: 12px;
+  }
+
+  img{
+    height: 30px;
+  }
+
+  input[type="checkbox"] {
+  accent-color:#7c3aed;
+  transform: scale(1.1);
+}
+}
